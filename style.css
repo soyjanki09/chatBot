@@ -1,0 +1,63 @@
+body{
+    font-family: sans-serif;
+   /* background:#4b11a9;*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+    background-image: url("https://www.collegeplanningsource.com/wp-content/uploads/2025/06/college-admissions-consulting-san-diego-meeting-e.png");
+    background-size: cover;
+
+}
+.chatbot{
+    width:320px;
+   /* height:400px;*/
+    background:white;
+    padding:15px;
+    border-radius:20px;
+    box-shadow: 0px 5px 20px #108b29;
+
+}
+h2{
+    text-align:center;
+}
+.chatBox{
+    height:200px;
+    overflow-y: auto;
+    padding:15px;
+    border-radius:12px;
+    background:#f8fafc;
+    display: flex;
+    flex-direction:column;
+    gap:12px;
+}
+.bot,.user{
+    padding:10px 14px;
+    max-width:75%;
+    font-size:14px;
+    line-height:1.4;
+    word-wrap:break-word;
+}
+.user{
+    background:#4f46e5;
+    color:#ffffff;
+    align-self:flex-end;
+    border-radius:16px 16px 2px;
+}
+input{
+    flex:1;
+    padding:10px 14px;
+    border:none;
+    border-radius:20px;
+    outline:none;
+    font-size:14px;
+}
+button{
+    padding:10px 18px;
+    border:none;
+    border-radius:8px;
+    background:#4f46e5;
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+}
